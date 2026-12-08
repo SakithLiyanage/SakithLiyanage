@@ -1,135 +1,165 @@
+
+<!-- ================= HEADER ================= -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Sakith%20Liyanage&fontSize=60&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" alt="Header"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:164E63,100:0891B2&text=Sakith%20Liyanage&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
+
+<a href="https://sakithliyanage.github.io/sakithliyanage.com">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:sakithchanlaka2004@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-0E7490?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/sakithchanlaka">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=sakithliyanage&style=flat-square&color=0891B2&label=PROFILE+VIEWS" />
+
 </div>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0CE6F2&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;MERN+Stack+Enthusiast;Tech+Explorer;Passionate+Coder" alt="Typing SVG" />
-</h3>
+---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sakithliyanage&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
-  <a href="https://sakithliyanage.github.io/sakithliyanage.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-Portfolio-3b82f6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="website" />
-  </a>  
-  
-  <a href="mailto:sakithchanlaka2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
+<!-- ================= ABOUT ================= -->
+
+## 👨‍💻 About Me
+
+```javascript
+const sakith = {
+    name: "Sakith Liyanage",
+    role: "Software Engineer",
+    company: "Data Management Systems (Pvt) Ltd",
+    education: "BSc (Hons) Software Engineering",
+
+    interests: [
+        "Full-Stack Development",
+        "Enterprise Software Solutions",
+        "System Architecture",
+        "AI-Powered Applications",
+        "Cloud & DevOps"
+    ],
+
+    primaryStack: ["JavaScript", "React", "Node.js", "Express", "MongoDB"],
+
+    currentlyExploring: [
+        "ASP.NET Core",
+        "PostgreSQL",
+        "System Design",
+        "AI Integration"
+    ],
+
+    motto: "Building solutions, one commit at a time."
+};
+```
+
+I'm a Software Engineer passionate about designing and developing modern, scalable software solutions. I enjoy working across the entire development lifecycle — from designing intuitive user interfaces to building robust backend systems, APIs, and database architectures.
+
+I believe in continuous learning, clean code, and creating technology that solves real-world problems.
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Languages
+<div>
+<img src="https://skillicons.dev/icons?i=js,ts,java,cs,php,c,cpp,dart,kotlin,html,css" />
 </div>
 
-<!-- About Me Section -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="380px" max-width="400px" width="300px" align="right" alt="Computer">
-  
-  <h2>👨‍💻 About Me</h2>
-  <p align="left">
-    I'm a passionate developer currently focused on mastering the MERN stack. My journey in tech is driven by curiosity and a desire to build impactful solutions.
-    <br><br>
-    💼 <b>Currently:</b> Exploring Full-Stack Development
-    <br>
-    🌱 <b>Learning:</b> Asp .Net + jQuery + PostgreSQL
-    <br>
-    🎯 <b>Goal:</b> Building scalable web applications
-    <br>
-    ⚡ <b>Fun fact:</b> Gaming enthusiast (COD Mobile: Viper | MLBB: Suckit)
-  </p>
+### Frontend Development
+<div>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,jquery,figma" />
 </div>
 
-<br><br>
-<!-- Tech Stack Section -->
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
-<div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dot-net&logoColor=white" alt="asp.net core" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jquery" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="express" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="mongodb" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="java" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="php" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="bootstrap" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="cpp" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="dart" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="flutter" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="figma" />
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black" alt="photoshop" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white" alt="illustrator" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" alt="android studio" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="kotlin" />
+### Backend Development
+<div>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,php" />
 </div>
 
-<br>
-
-<!-- GitHub Stats Section -->
-<h2 align="center">📊 GitHub Stats</h2>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sakithliyanage&show_icons=true&count_private=true&hide_border=true&title_color=0CE6F2&icon_color=0CE6F2&text_color=c9d1d9&bg_color=0d1117" 
-  alt="SakithLiyanage's GitHub Stats" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakithliyanage&layout=compact&hide_border=true&title_color=0CE6F2&text_color=c9d1d9&bg_color=0d1117" 
-  alt="Most Used Languages" height="180em" />
+### Databases & Cloud
+<div>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,aws,cloudflare" />
 </div>
 
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sakithliyanage&theme=tokyonight&hide_border=true&stroke=0CE6F2&background=0D1117&ring=0CE6F2&fire=fe8019&currStreakLabel=0CE6F2" alt="GitHub Streak" />
+### Mobile Development
+<div>
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio" />
 </div>
 
-<br>
-
-<!-- Connect Section -->
-<h2 align="center">🌐 Let's Connect</h2>
-<div align="center">
-  <a href="https://linkedin.com/in/sakithchanlaka" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://fb.com/sakithchanlaka" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://github.com/sakithliyanage" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://sakithliyanage.github.io/sakithliyanage.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
+### Development Tools
+<div>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman,linux" />
 </div>
 
-<br>
+---
 
-<!-- Projects Section -->
-<h2 align="center">🎨 Projects Showcase</h2>
+## 🚀 Featured Projects
+
 <div align="center">
-  <a href="https://github.com/sakithliyanage?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/View_All_Projects-4C9B87?style=for-the-badge&logo=github" alt="Projects" />
-  </a>
+
+<a href="https://github.com/sakithliyanage?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
 </div>
 
-<br>
-<!-- Quote Section -->
+| Project | Description | Technologies |
+|:---|:---|:---|
+| PulseVest | Stock analytics and investment insights platform | MERN Stack |
+| AI WhatsApp SME Assistant | AI-powered conversational assistant for small businesses | AI, Node.js |
+| Smart Vehicle Service Predictor | Predictive vehicle maintenance application | Flutter |
+
+---
+
+## 📊 GitHub Analytics
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakithliyanage&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakithliyanage&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=sakithliyanage&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" />
+
 </div>
 
-<br>
+---
 
-<!-- Footer Section -->
+## 🐍 Contribution Activity
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Footer"/>
+
+<img src="https://raw.githubusercontent.com/SakithLiyanage/SakithLiyanage/output/github-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+
 </div>
 
-<!-- Snake Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakithLiyanage/SakithLiyanage/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SakithLiyanage/SakithLiyanage/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/SakithLiyanage/SakithLiyanage/output/github-snake.svg" />
-</picture>
+---
+
+## 🌐 Let's Connect
 
 <div align="center">
-  <h6>Made with ❤️ by Sakith Liyanage</h6>
+
+<a href="https://linkedin.com/in/sakithchanlaka">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://fb.com/sakithchanlaka">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+<a href="mailto:sakithchanlaka2004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/sakithliyanage">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**"Great software is built through curiosity, creativity, and consistency."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=110&section=footer" width="100%" />
+
 </div>
