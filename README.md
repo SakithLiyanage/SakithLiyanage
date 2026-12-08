@@ -5,7 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:164E63,100:0891B2&text=Sakith%20Liyanage&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 
-<a href="https://sakithliyanage.github.io/sakithliyanage.com">
+<a href="https://sakith.me/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="mailto:sakithchanlaka2004@gmail.com">
