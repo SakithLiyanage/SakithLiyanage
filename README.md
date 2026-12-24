@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="./profile/hero.svg" width="100%" alt="Sakith Liyanage, full-stack software engineer in Colombo, Sri Lanka" /></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/hero-still.webp" /><img src="./profile/hero.webp" width="100%" alt="Sakith Liyanage, full-stack software engineer in Colombo, Sri Lanka" /></picture></p>
 
 <a href="https://sakith.me/"><img src="./profile/link-site.svg" width="180" alt="Portfolio: sakith.me" /></a>
 <a href="https://www.linkedin.com/in/sakith-chanlaka/"><img src="./profile/link-linkedin.svg" width="180" alt="LinkedIn" /></a>
@@ -10,12 +10,12 @@
 
 <h3 align="left">Selected work</h3>
 
-<a href="https://github.com/SakithLiyanage/Solvance-Smart-SolarMicrogrid-Trading-System"><img src="./profile/work-solvance.svg" width="400" alt="Solvance: Energy trading for smart solar microgrids. Built with ASP.NET Core, React, Java" /></a>
-<a href="https://github.com/SakithLiyanage/BizPilot-Project"><img src="./profile/work-bizpilot.svg" width="400" alt="BizPilot AI: WhatsApp automation and inventory for small firms. Built with TypeScript, Node.js, Flutter" /></a>
-<a href="https://github.com/SakithLiyanage/SynapseCare-Cloud-Native-Healthcare-Platform"><img src="./profile/work-synapsecare.svg" width="400" alt="SynapseCare: Cloud-native healthcare platform. Built with Spring Boot, RabbitMQ, Kubernetes" /></a>
-<a href="https://github.com/SakithLiyanage/J26-SE-334"><img src="./profile/work-heart.svg" width="400" alt="HEART: Research platform for mobile robustness testing. Built with React, Three.js, Qwen2-VL" /></a>
-<a href="https://github.com/SakithLiyanage/NGO-donation-tracker"><img src="./profile/work-trustfund.svg" width="400" alt="TrustFund: Donation tracking and transparency for NGOs. Built with React, Express, MongoDB" /></a>
-<a href="https://github.com/SakithLiyanage/BuildMart-Secure"><img src="./profile/work-buildmart.svg" width="400" alt="BuildMart Secure: Security-hardened auction site for construction. Built with React, Express, OAuth 2.0" /></a>
+<a href="https://github.com/SakithLiyanage/Solvance-Smart-SolarMicrogrid-Trading-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-solvance-still.webp" /><img src="./profile/work-solvance.webp" width="400" alt="Solvance: Energy trading for smart solar microgrids. Built with ASP.NET Core, React, Java" /></picture></a>
+<a href="https://github.com/SakithLiyanage/BizPilot-Project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-bizpilot-still.webp" /><img src="./profile/work-bizpilot.webp" width="400" alt="BizPilot AI: WhatsApp automation and inventory for small firms. Built with TypeScript, Node.js, Flutter" /></picture></a>
+<a href="https://github.com/SakithLiyanage/SynapseCare-Cloud-Native-Healthcare-Platform"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-synapsecare-still.webp" /><img src="./profile/work-synapsecare.webp" width="400" alt="SynapseCare: Cloud-native healthcare platform. Built with Spring Boot, RabbitMQ, Kubernetes" /></picture></a>
+<a href="https://github.com/SakithLiyanage/J26-SE-334"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-heart-still.webp" /><img src="./profile/work-heart.webp" width="400" alt="HEART: Research platform for mobile robustness testing. Built with React, Three.js, Qwen2-VL" /></picture></a>
+<a href="https://github.com/SakithLiyanage/NGO-donation-tracker"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-trustfund-still.webp" /><img src="./profile/work-trustfund.webp" width="400" alt="TrustFund: Donation tracking and transparency for NGOs. Built with React, Express, MongoDB" /></picture></a>
+<a href="https://github.com/SakithLiyanage/BuildMart-Secure"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./profile/work-buildmart-still.webp" /><img src="./profile/work-buildmart.webp" width="400" alt="BuildMart Secure: Security-hardened auction site for construction. Built with React, Express, OAuth 2.0" /></picture></a>
 
 **Try them:** [Solvance video](https://youtu.be/ESs88kLkrvk) · [HEART](https://heart-sand.vercel.app) · [BuildMart](https://buildmart-system.vercel.app) · [All projects](https://sakith.me/)
 
