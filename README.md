@@ -1,165 +1,32 @@
-
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:164E63,100:0891B2&text=Sakith%20Liyanage&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
+<p><img src="./assets/hero.svg" width="100%" alt="Sakith Liyanage, full-stack software engineer in Colombo, Sri Lanka" /></p>
 
-<a href="https://sakith.me/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="mailto:sakithchanlaka2004@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-0E7490?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/sakithchanlaka">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0E7490?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://sakith.me/"><img src="./assets/btn-portfolio.svg" width="180" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/sakith-chanlaka/"><img src="./assets/btn-linkedin.svg" width="180" alt="LinkedIn" /></a>
+<a href="mailto:sakithchanlaka2004@gmail.com"><img src="./assets/btn-email.svg" width="180" alt="Email" /></a>
 
-<br/>
+<h3><img src="./assets/h-projects.svg" width="100%" alt="Projects" /></h3>
 
-<img src="https://komarev.com/ghpvc/?username=sakithliyanage&style=flat-square&color=0891B2&label=PROFILE+VIEWS" />
+<a href="https://github.com/SakithLiyanage/Solvance-Smart-SolarMicrogrid-Trading-System"><img src="./assets/p-solvance.svg" width="400" alt="Solvance: Energy trading for smart solar microgrids. Built with ASP.NET Core, React, Java" /></a>
+<a href="https://github.com/SakithLiyanage/BizPilot-Project"><img src="./assets/p-bizpilot.svg" width="400" alt="BizPilot AI: WhatsApp automation and inventory for small firms. Built with TypeScript, Node.js, Flutter" /></a>
+<a href="https://github.com/SakithLiyanage/SynapseCare-Cloud-Native-Healthcare-Platform"><img src="./assets/p-synapsecare.svg" width="400" alt="SynapseCare: Cloud-native healthcare platform. Built with Spring Boot, RabbitMQ, K8s" /></a>
+<a href="https://github.com/SakithLiyanage/J26-SE-334"><img src="./assets/p-heart.svg" width="400" alt="HEART: Research platform for mobile robustness testing. Built with React, Three.js, Qwen2-VL" /></a>
+<a href="https://github.com/SakithLiyanage/NGO-donation-tracker"><img src="./assets/p-trustfund.svg" width="400" alt="TrustFund: Donation tracking and transparency for NGOs. Built with React, Express, MongoDB" /></a>
+<a href="https://github.com/SakithLiyanage/BuildMart-Secure"><img src="./assets/p-buildmart.svg" width="400" alt="BuildMart Secure: Security-hardened auction site for construction. Built with React, Express, OAuth 2.0" /></a>
 
-</div>
+**See it running:** [Solvance demo](https://youtu.be/ESs88kLkrvk) · [HEART](https://heart-sand.vercel.app) · [BuildMart](https://buildmart-system.vercel.app) · [All projects](https://sakith.me/)
 
----
+<h3><img src="./assets/h-stack.svg" width="100%" alt="Stack" /></h3>
 
-<!-- ================= ABOUT ================= -->
+<img src="./assets/stack.svg" width="100%" alt="Languages: JavaScript, TypeScript, Java, C#, PHP, Dart, Kotlin; Frontend: React, Next.js, Tailwind CSS, Bootstrap; Backend: Node.js, Express, ASP.NET Core, Spring Boot; Data: MongoDB, PostgreSQL, MySQL, Firebase; Mobile: Flutter, Android; Cloud: Docker, Kubernetes, AWS, Cloudflare, Linux" />
 
-## 👨‍💻 About Me
+<h3><img src="./assets/h-highlights.svg" width="100%" alt="Highlights" /></h3>
 
-```javascript
-const sakith = {
-    name: "Sakith Liyanage",
-    role: "Software Engineer",
-    company: "Data Management Systems (Pvt) Ltd",
-    education: "BSc (Hons) Software Engineering",
+<img src="./assets/highlights.svg" width="100%" alt="First runner-up, SLIIT MS Club Mini Hackathon 2025. Top 10 finalist, ReviveNation CodeFest 2025. Dean&#x27;s List at SLIIT three times." />
 
-    interests: [
-        "Full-Stack Development",
-        "Enterprise Software Solutions",
-        "System Architecture",
-        "AI-Powered Applications",
-        "Cloud & DevOps"
-    ],
+<h3><img src="./assets/h-activity.svg" width="100%" alt="Activity" /></h3>
 
-    primaryStack: ["JavaScript", "React", "Node.js", "Express", "MongoDB"],
-
-    currentlyExploring: [
-        "ASP.NET Core",
-        "PostgreSQL",
-        "System Design",
-        "AI Integration"
-    ],
-
-    motto: "Building solutions, one commit at a time."
-};
-```
-
-I'm a Software Engineer passionate about designing and developing modern, scalable software solutions. I enjoy working across the entire development lifecycle — from designing intuitive user interfaces to building robust backend systems, APIs, and database architectures.
-
-I believe in continuous learning, clean code, and creating technology that solves real-world problems.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Languages
-<div>
-<img src="https://skillicons.dev/icons?i=js,ts,java,cs,php,c,cpp,dart,kotlin,html,css" />
-</div>
-
-### Frontend Development
-<div>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,jquery,figma" />
-</div>
-
-### Backend Development
-<div>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,php" />
-</div>
-
-### Databases & Cloud
-<div>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,aws,cloudflare" />
-</div>
-
-### Mobile Development
-<div>
-<img src="https://skillicons.dev/icons?i=flutter,androidstudio" />
-</div>
-
-### Development Tools
-<div>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,postman,linux" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/sakithliyanage?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| PulseVest | Stock analytics and investment insights platform | MERN Stack |
-| AI WhatsApp SME Assistant | AI-powered conversational assistant for small businesses | AI, Node.js |
-| Smart Vehicle Service Predictor | Predictive vehicle maintenance application | Flutter |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakithliyanage&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakithliyanage&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sakithliyanage&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/SakithLiyanage/SakithLiyanage/output/github-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/sakithchanlaka">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://fb.com/sakithchanlaka">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
-<a href="mailto:sakithchanlaka2004@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/sakithliyanage">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**"Great software is built through curiosity, creativity, and consistency."**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=110&section=footer" width="100%" />
+<img src="https://streak-stats.demolab.com?user=SakithLiyanage&background=0A1016&border=1F303C&border_radius=12&stroke=1F303C&ring=22D3EE&fire=FBBF24&currStreakLabel=22D3EE&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=93A4B3&card_width=840" width="100%" alt="GitHub contribution streak" />
 
 </div>
