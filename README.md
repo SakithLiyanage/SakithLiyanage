@@ -19,9 +19,34 @@
 
 **Try them:** [Solvance video](https://youtu.be/ESs88kLkrvk) · [HEART](https://heart-sand.vercel.app) · [BuildMart](https://buildmart-system.vercel.app) · [All projects](https://sakith.me/)
 
+<h3 align="left">Security spotlight</h3>
+
+<p><a href="https://github.com/SakithLiyanage/BuildMart-Secure"><img src="./profile/spotlight.svg" width="100%" alt="25 security weaknesses fixed in BuildMart Secure, a hardened version of my auction marketplace checked against CWE" /></a></p>
+
+<h3 align="left">More builds</h3>
+
+<a href="https://github.com/SakithLiyanage/NovaPOS_POS_System"><img src="./profile/more-novapos.svg" width="264" alt="NovaPOS: AI-assisted point of sale" /></a>
+<a href="https://github.com/SakithLiyanage/Ripple-Studio-Booking-Platform"><img src="./profile/more-ripple.svg" width="264" alt="Ripple Studio: Recording studio booking" /></a>
+<a href="https://github.com/SakithLiyanage/LangBridge-Language-Translator"><img src="./profile/more-langbridge.svg" width="264" alt="LangBridge: Sinhala, Tamil, English" /></a>
+<a href="https://github.com/SakithLiyanage/CreativeForge-Creative-Studio"><img src="./profile/more-creativeforge.svg" width="264" alt="CreativeForge: AI media tools dashboard" /></a>
+<a href="https://github.com/SakithLiyanage/e-Grama-digital-certificate-issuance-and-management-platform-for-Sri-Lanka"><img src="./profile/more-egrama.svg" width="264" alt="e-Grama: Digital certificates" /></a>
+<a href="https://github.com/SakithLiyanage/CashWire_Financial_Tracking_Mobile_App"><img src="./profile/more-cashwire.svg" width="264" alt="CashWire: Finance tracking on Android" /></a>
+
+<h3 align="left">How it all connects</h3>
+
+<p><img src="./profile/system.svg" width="100%" alt="Interface: React, Next.js, Flutter. API: Node.js, ASP.NET Core, Spring Boot. Data: MongoDB, PostgreSQL, MySQL. Runs on Docker, Kubernetes, AWS, Cloudflare and Linux." /></p>
+
 <h3 align="left">Tools I use</h3>
 
 <p><img src="./profile/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, ASP.NET Core, Spring Boot, MongoDB, PostgreSQL, MySQL, Firebase, Docker, Kubernetes, AWS, Cloudflare, Linux, Java, C#, PHP, Dart, Kotlin, Flutter, Android, Bootstrap" /></p>
+
+<h3 align="left">Journey</h3>
+
+<p><img src="./profile/journey.svg" width="100%" alt="2022: finished school at Mahinda Rajapaksha College, Homagama. 2023: joined SLIIT for a BSc (Hons) in IT, Software Engineering. 2025: became a Software Engineer at Data Management Systems. 2027: degree due to finish." /></p>
+
+<h3 align="left">Certifications</h3>
+
+<p><img src="./profile/certifications.svg" width="100%" alt="AWS Essential Training for Developers, LinkedIn Learning, 2026; Next.js full-stack course, LinkedIn Learning, 2026; AI/ML Engineer Stage 1, SLIIT; MongoDB Node.js Developer Path, Learning path" /></p>
 
 <h3 align="left">Contributions</h3>
 
@@ -33,5 +58,7 @@
 </p>
 
 <img src="https://streak-stats.demolab.com?user=SakithLiyanage&background=0E1218&border=222A35&border_radius=24&stroke=222A35&ring=22D3EE&fire=60A5FA&currStreakLabel=67E8F9&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C8D2DE&dates=A3AFBF&card_width=840" width="100%" alt="GitHub contribution streak" />
+
+<p><a href="mailto:sakithchanlaka2004@gmail.com"><img src="./profile/contact.svg" width="100%" alt="Let's build something. Email sakithchanlaka2004@gmail.com" /></a></p>
 
 </div>
